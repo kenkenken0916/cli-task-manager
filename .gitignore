@@ -1,0 +1,3 @@
+task
+*.o
+tasks.db
